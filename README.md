@@ -154,7 +154,7 @@ Reproducibility record: the exact command invocations and terminal outputs are p
 Experiment 02: What Did the Participant-Specific Transaction Visibility Test Reveal?
 The second experiment showed that Participant A’s RPC returned a submitted transaction, receipt, and block, while Participant B’s RPC did not return the corresponding records at the time of observation.
 
-Press enter or click to view image in full size
+![Fourth image](./fourth%20image.webp)
 
 The RPC comparison did not establish that the two participant environments were mutually synchronised. Both endpoints returned eth_syncing=false, but both reported zero peers. Participant B was approximately 16,515 blocks behind Participant A at the comparison time. Participant B logs also showed consensus or execution lag, no peers subscribed to gossip, and isolated-node conditions.
 
@@ -169,7 +169,8 @@ The third experiment demonstrated role inspection, a successful role grant, auth
 
 The PNH endpoint was http://private-hub:3445 and returned chain ID 1337. The test inspected ParticipantStorageV1 and RaylsAccessManagerV1 through their proxy addresses, together with the DeploymentProxyRegistry.
 
-Press enter or click to view image in full size
+![Fifth image](./fifth%20image.webp)
+
 The participant query returned participant 12345 as ACTIVE with the ISSUER role, participant 12346 as ACTIVE with the ISSUER role, and participant 999 as INACTIVE. The inspected role identifiers were ADMIN_ROLE (0), PRIVATE_NETWORK_OPERATOR (15), NETWORK_AUDITOR (16), COMPLIANCE_OFFICER (17), and TOKEN_MANAGER (18). PRIVATE_NETWORK_OPERATOR was administered by ADMIN_ROLE; the latter three roles were administered by PRIVATE_NETWORK_OPERATOR.
 
 The selector mappings for updateStatus(), addParticipants(), and updateRole() pointed to PRIVATE_NETWORK_OPERATOR. A registry audit reported 30 managed contracts and 86 live selector mappings, with 86 of 86 reported OK. It also returned an invalid-fragment warning for the baseStandard enum; the operational impact of that warning was not established.
@@ -179,6 +180,8 @@ An unauthorized static call from a dead address reverted with RaylsAccessManaged
 The post-transaction read returned hasRole=true, with zero execution delay.
 
 Participant 12346 was then changed from ACTIVE to INACTIVE and back to ACTIVE. Both transactions returned successful receipts, and subsequent state reads reflected the transitions.
+
+![Sixth image](./sixth%20i%20age.webp)
 
 The corresponding block hashes were 0xad0bdf0b74e8b7a4abb99522c18b2e5967f59b5f268c170d4a96b5bb101dfb2a for the INACTIVE transition and 0x8d5c698af81166723d845af9ee073ff12b6ec2682a3695520aedf3e17f5bed3e for the ACTIVE transition. The final participant state was ACTIVE.
 
@@ -501,24 +504,39 @@ The following primary sources support the platform descriptions and technical ar
 Permissioned EVM infrastructure
 
 Hyperledger Besu — Private Networks
+
 https://docs.besu-eth.org/private-networks
+
 ZKsync — Prividium Overview
+
 https://docs.zksync.io/zk-stack/prividium/overview
+
 Polygon — Build a Private Blockchain for Your Institution with Privacy Upgrade to Polygon CDK
+
 https://polygon.technology/blog/build-a-private-blockchain-for-your-institution-with-privacy-upgrade-to-polygon-cdk
+
 Rayls architecture and technical documentation
 
 Rayls — Sovereign Architecture and Components
+
 https://docs.rayls.com/docs/rayls-sovereign-architecture
+
 Rayls — Private Network Technical Architecture
+
 https://docs.rayls.com/docs/private-network-architecture
+
 Rayls — Rayls Private Networks
+
 https://docs.rayls.com/docs/rayls-private-networks
+
 Rayls — Private Network Auditor Explorer
+
 https://docs.rayls.com/docs/private-network-auditor-explorer
+
 Independent technical investigation
 
 Independent Verification of Rayls Sovereign and Private Network ,Public GitHub Evidence Archive
+
 https://github.com/PeterHelmes/Independent-Verification-of-Rayls-Sovereign-and-Private-Network
 
 The GitHub repository contains the experiment reports, methodology, recorded command outputs, JSON-RPC evidence, and final findings used in the independent investigation.
