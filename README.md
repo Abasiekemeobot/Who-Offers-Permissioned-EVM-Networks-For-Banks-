@@ -1,5 +1,7 @@
 ## Who-Offers-Permissioned-EVM-Networks-For-Banks-
 
+![First image](./first.webp)
+
 Banks and other financial institutions can build or join permissioned EVM networks using infrastructure from Hyperledger Besu, ZKsync Prividium, Polygon CDK, and Rayls. These approaches differ in how they control participation, deploy infrastructure, protect transaction data, connect to public blockchains, and provide authorised access for oversight.
 
 A permissioned EVM network combines Ethereum-compatible smart-contract execution with controlled membership. Instead of allowing anyone to participate, the network restricts access according to rules established by its operator or participating institutions. For banks, the important question is therefore not simply whether a platform supports EVM, but who operates the infrastructure, who can transact, who can see transaction information, and how regulators or auditors obtain access.
