@@ -98,6 +98,8 @@ Rayls provides a coordinated set of EVM environments rather than a single permis
 
 ## How Do the Different Approaches Compare ?
 
+![Second image](./secondimage.webp)
+
 The comparison shows why these platforms should not be treated as identical alternatives. Besu provides a flexible EVM client from which organisations can build private networks. Prividium and Polygon CDK describe approaches that combine private execution with cryptographic anchoring to Ethereum. Rayls separates each institution’s ledger from the shared network used to coordinate activity between institutions. A bank evaluating these systems should therefore compare the complete deployment, not just the underlying chain. The relevant questions include who controls the infrastructure, what information is visible to each role, how external settlement works, and what operational responsibilities remain with the bank.
 
 ## How Does Rayls Approach Institutional EVM Infrastructure?
@@ -142,6 +144,8 @@ Experiment 01 : Could a Native-Value Transaction Be Executed on the EVM Environm
 The first experiment demonstrated that a one-wei native-value transaction could be submitted and verified on a separate, one-validator local development chain.
 
 The tested chain had chain ID 2017. It was a separate local development node, not the initial Axyl node. The transaction was included in block 8847 (0x228f), and the receipt returned status 0x1. Gas used was 21,000, with an effective gas price of one raw gas-price unit.
+
+![Third image](./third%20image.webp)
 
 The observed account-state changes were consistent with the transfer and gas charge. The experiment was completed for this native-value transfer scope only. It did not test Solidity contract deployment or contract interaction, multiple participants, permissioning, Hub or relayer behaviour, or Enygma.
 
